@@ -1,0 +1,17 @@
+{
+  "name": "flyrank-sqlite-tasks-api",
+  "version": "1.0.0",
+  "description": "Tasks CRUD API with SQLite — FlyRank Internship Assignment 3",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": ["api", "express", "sqlite", "crud", "flyrank"],
+  "author": "Tushar Jain",
+  "license": "MIT",
+  "dependencies": {
+    "better-sqlite3": "^11.10.0",
+    "express": "^4.21.0"
+  }
+}

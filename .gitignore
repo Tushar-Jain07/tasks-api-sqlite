@@ -1,0 +1,10 @@
+# Node
+node_modules/
+
+# SQLite database file (created at runtime)
+tasks.db
+tasks.db-shm
+tasks.db-wal
+
+# Environment
+.env
